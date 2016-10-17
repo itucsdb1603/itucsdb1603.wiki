@@ -1,3 +1,3 @@
 # Milestone 2
 
-![](https://postimg.org/image/xix9icqs9/)
+![](https://s12.postimg.org/ltt9udztp/mile2.jpg)
