@@ -1,1 +1,1 @@
-![Announcements Page](http://itucsdb1603.mybluemix.net/announcements)Milestone 2
+![](http://itucsdb1603.mybluemix.net/announcements)
