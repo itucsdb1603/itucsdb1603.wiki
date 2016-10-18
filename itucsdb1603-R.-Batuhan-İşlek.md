@@ -1,1 +1,1 @@
-[[http://itucsdb1603.mybluemix.net/announcements]]
+![](https://s15.postimg.org/m4uvmmv17/Announcement_Page.png)
