@@ -1,1 +1,1 @@
-![](http://itucsdb1603.mybluemix.net/announcements)
+[[http://itucsdb1603.mybluemix.net/announcements]]
