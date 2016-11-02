@@ -1,4 +1,4 @@
-# ** The basic insert-delete-update-select moderators operations**
+#  The basic insert-delete-update-select moderators operations
 
 ![Start](https://s15.postimg.org/ugmht6rl7/start.jpg)
 * This is what the default page looks like. There is no data in the database.
