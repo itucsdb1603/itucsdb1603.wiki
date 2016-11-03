@@ -6,7 +6,9 @@
 
 Adding events works as in the figures given below:
 
+[[images/Screen Shot 2016-11-03 at 13.23.58.png]]
+
 [[images/Screen Shot 2016-11-03 at 13.24.11.png]]
 
-[[images/Screen Shot 2016-11-03 at 13.23.58.png]]
+
 
