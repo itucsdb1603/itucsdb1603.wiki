@@ -27,10 +27,17 @@ In the deletion, id number of the announcement is written in the "ID to delete" 
 
 After the delete, announcement with the selected id is removed from the list.
 
+[![3.png](https://s22.postimg.org/xx6okfb9t/image.png)](https://postimg.org/image/ympgwsbt9/)
 
 ## Editing an announcement
 
 In the editing, an announcement's either ID number or the content can be edited.
 
+[![6.png](https://s11.postimg.org/u52gunnub/image.png)](https://postimg.org/image/6e33cjnn3/)
+
+[![8.png](https://s11.postimg.org/6xauj2z5f/image.png)](https://postimg.org/image/91v7k60rz/)
+
 After the edit, announcement with the selected id is updated on the list.
+
+[![9.png](https://s17.postimg.org/femhfpq7j/image.png)](https://postimg.org/image/8o606a31n/)
 
