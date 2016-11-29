@@ -28,7 +28,7 @@ Adding places works as in the figures given below:
 
 ![](https://s16.postimg.org/wqd6qct51/Screen_Shot_2016_11_29_at_12_11_44.png)
 
-When a place needs to be deleted, the operation is performed on the database but on the website there is an error about the places listing on the user interface.
+Deleting places works as in the figures given below:
 
 ![](https://s13.postimg.org/ynzewqad3/Screen_Shot_2016_11_29_at_12_38_20.png)
 
