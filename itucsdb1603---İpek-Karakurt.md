@@ -11,5 +11,6 @@ Adding events works as in the figures given below:
 [[images/Screen Shot 2016-11-03 at 13.24.11.png]]
 
 Deleting events works as in the figures given below:
-
-[[https://postimg.org/image/iylxq2frz/]]
+![](https://s18.postimg.org/dh1lqvr6x/Screen_Shot_2016_11_29_at_03_18_18_03_34_26.png)
+![](https://s13.postimg.org/liyxpd7gn/Screen_Shot_2016_11_29_at_03_18_34_03_34_26.png)
+![](https://s11.postimg.org/oa0uas1ur/Screen_Shot_2016_11_29_at_03_18_47_03_34_26.png)
