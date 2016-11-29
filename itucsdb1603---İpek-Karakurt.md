@@ -12,5 +12,4 @@ Adding events works as in the figures given below:
 
 Deleting events works as in the figures given below:
 
-https://s11.postimg.org/oa0uas1ur/Screen_Shot_2016_11_29_at_03_18_47_03_34_26.png
-
+[[https://postimg.org/image/iylxq2frz/]]
