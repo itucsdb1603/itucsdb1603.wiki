@@ -28,10 +28,9 @@ Adding places works as in the figures given below:
 
 ![](https://s21.postimg.org/6bzns8qbr/Screen_Shot_2016_11_29_at_13_33_04.png)
 
-Adding events works as in the figures given below:
+Event places are chosen via a select list that contains a list of previously added places. Adding events works as in the figures given below:
 
 ![](https://s18.postimg.org/5dip7t9xl/Screen_Shot_2016_11_29_at_13_29_28.png)
 
 ![](https://s18.postimg.org/sqgqqbq15/Screen_Shot_2016_11_29_at_13_29_36.png)
 
-Deleting places works as in the figures given below:
