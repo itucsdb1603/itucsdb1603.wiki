@@ -10,6 +10,7 @@ Adding events works as in the figures given below:
 
 [[images/Screen Shot 2016-11-03 at 13.24.11.png]]
 
+**UPDATE:** Delete operation doesn't work anymore, as a result of changes made after the creation of this wiki section.
 Deleting events works as in the figures given below:
 
 ![](https://s18.postimg.org/dh1lqvr6x/Screen_Shot_2016_11_29_at_03_18_18_03_34_26.png)
@@ -30,8 +31,6 @@ Adding places works as in the figures given below:
 
 Deleting places works as in the figures given below:
 
-![](https://s13.postimg.org/ynzewqad3/Screen_Shot_2016_11_29_at_12_38_20.png)
+![](https://s18.postimg.org/5dip7t9xl/Screen_Shot_2016_11_29_at_13_29_28.png)
 
-![](https://s13.postimg.org/es3fh6tbr/Screen_Shot_2016_11_29_at_12_38_32.png)
-
-![](https://s13.postimg.org/q3635k06v/Screen_Shot_2016_11_29_at_12_38_39.png)
+![](https://s18.postimg.org/sqgqqbq15/Screen_Shot_2016_11_29_at_13_29_36.png)
