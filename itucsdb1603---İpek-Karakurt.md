@@ -17,3 +17,13 @@ Deleting events works as in the figures given below:
 ![](https://s13.postimg.org/liyxpd7gn/Screen_Shot_2016_11_29_at_03_18_34_03_34_26.png)
 
 ![](https://s11.postimg.org/oa0uas1ur/Screen_Shot_2016_11_29_at_03_18_47_03_34_26.png)
+
+# Milestone 5
+
+A new entity called "Place" is created in order to be linked with "Event" entity via a foreign key.
+
+Adding places works as in the figures given below:
+
+![](https://s16.postimg.org/51qjiu64l/Screen_Shot_2016_11_29_at_12_11_31.png)
+
+![](https://s16.postimg.org/wqd6qct51/Screen_Shot_2016_11_29_at_12_11_44.png)
