@@ -30,8 +30,8 @@ Adding places works as in the figures given below:
 
 When a place needs to be deleted, the operation is performed on the database but on the website there is an error about the places listing on the user interface.
 
-![](https://s18.postimg.org/m0y5zawyx/Screen_Shot_2016_11_29_at_12_28_54.png)
+![](https://s13.postimg.org/ynzewqad3/Screen_Shot_2016_11_29_at_12_38_20.png)
 
-![](https://s18.postimg.org/3zf11i2y1/Screen_Shot_2016_11_29_at_12_28_31.png)
+![](https://s13.postimg.org/es3fh6tbr/Screen_Shot_2016_11_29_at_12_38_32.png)
 
-![](https://s18.postimg.org/ciyez9bah/Screen_Shot_2016_11_29_at_12_28_20.png)
+![](https://s13.postimg.org/q3635k06v/Screen_Shot_2016_11_29_at_12_38_39.png)
