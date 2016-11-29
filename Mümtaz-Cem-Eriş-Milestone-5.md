@@ -1,4 +1,4 @@
-# The add-delete-update-select operations of a new entity whose name is IMGPOSTS is added. MODERATORS and IMGPOSTS are connected by a foreign key which is MODID. MODID is primary key (ID) of MODERATORS and foreign key of IMGPOSTS. Entities can be checked below.
+# The add-delete-update-select operations of a new entity whose name is IMGPOSTS are added. MODERATORS and IMGPOSTS are connected by a foreign key which is MODID. MODID is primary key (ID) of MODERATORS and foreign key of IMGPOSTS. Entities can be checked below.
 ![entities](https://s17.postimg.org/x53k8fkbz/entities.jpg)
 
 * After initialization of the database (http://itucsdb1603.mybluemix.net/initmods), two new moderators will be added in order to add new image posts.
